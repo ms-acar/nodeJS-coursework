@@ -1,0 +1,10 @@
+{
+    "name": "nodeDers1",
+    "version": "1.0.0",
+    "scripts": {
+        "start": "nodemon app.js"
+    },
+    "dependencies": {
+        "express": "^5.1.0"
+    }
+}
